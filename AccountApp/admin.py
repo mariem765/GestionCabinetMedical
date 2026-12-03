@@ -13,7 +13,7 @@ class SpecialtyAdmin(admin.ModelAdmin):
 @admin.register(Doctor)
 class DoctorAdmin(admin.ModelAdmin):
     list_display = ('last_name', 'first_name', 'license_number', 'phone')
-    search_fields = ('specialties',)
+    search_fields = ('last_name', 'first_name', 'specialties__name')
     ordering = ('last_name',)
 
 @admin.register(Patient)
