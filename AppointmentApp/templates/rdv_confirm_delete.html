@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Supprimer le rendez-vous</title>
+</head>
+<body>
+    <h1>Supprimer le rendez-vous</h1>
+    <p>Voulez-vous vraiment supprimer le rendez-vous du
+        <strong>{{ rdv.appointment_date|date:"d/m/Y H:i" }}</strong>
+        avec <strong>{{ rdv.doctor }}</strong> ?</p>
+
+    <form method="post">
+        {% csrf_token %}
+        <button type="submit">Oui, supprimer</button>
+        <a href="{% url 'appointment:mes_rdv' rdv.patient.id %}">Non, retour</a>
+    </form>
+</body>
+</html>

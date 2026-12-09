@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Rendez-vous</title>
+</head>
+<body>
+    {% if object %}
+        <h1>Modifier le rendez-vous</h1>
+    {% else %}
+        <h1>Prendre un rendez-vous pour {{ patient }}</h1>
+    {% endif %}
+
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">Enregistrer</button>
+    </form>
+    <p>Format de la date : 2026-12-20 10:00</p>
+</body>
+</html>

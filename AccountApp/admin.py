@@ -2,7 +2,7 @@ from django.contrib import admin
 from django.contrib.auth.admin import UserAdmin
 from .models import User, Doctor, Patient, Specialty
 
-# Register your models here.
+
 
 @admin.register(Specialty)
 class SpecialtyAdmin(admin.ModelAdmin):

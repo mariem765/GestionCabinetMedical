@@ -9,5 +9,5 @@ urlpatterns = [
     path('rdv/', include('AppointmentApp.urls')),
 ]
 
-# Pour pouvoir ouvrir les ordonnances (fichiers PDF) en mode développement
+
 urlpatterns += static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)

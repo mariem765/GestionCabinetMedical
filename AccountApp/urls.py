@@ -7,6 +7,7 @@ urlpatterns = [
     path("", views.index, name="index"),
     path("affiche", views.affiche, name="affiche"),
     path("bonjour/<str:classe>/", views.bonjour, name="bonjour"),
-    path("medecins/", views.ListMedecin, name="liste_medecins"),
+    path("medecins/", views.ListMedecin.as_view(), name="liste_medecins"),
     path("medecins/<int:id>/", views.DetailMedecin, name="detail_medecin"),
+    path("patients/", views.ListPatient.as_view(), name="liste_patients"),
 ]
